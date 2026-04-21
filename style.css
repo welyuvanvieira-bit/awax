@@ -1,0 +1,328 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+header {
+    height: 100px;
+    background-color: black;
+    color:#ffffff
+}
+.header {
+    max-width: 1140px;
+    height: 100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+}
+.logo {
+    width:80px;
+}
+.logoimg {
+    width: 80px;
+    height: 80px;
+    background-color: #b28756;
+    border-radius: 100%;
+    display: flex;  
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+}
+.menu {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end; 
+    text-decoration: none;
+    
+}
+.menu ul,.menu li {
+    display: flex;
+    list-style: none;  
+    color: #ffffff; 
+    /* gap: 20px;   posso trocar por padding left e right */
+    text-decoration: none;
+}
+.menu ul {
+    display: flex;
+}
+.menu li a {
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    padding-left: 10px;
+    padding-right: 10px;
+    height: 100px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 4px solid black;
+    font-size: 14px;
+}
+.menu li a:hover,
+.menu li.active a {
+    color: #b28756;
+    border-bottom: 4px solid #b28756;
+}
+.banner {
+    height:calc(100vh - 100px);
+    background-color: #504f4f;
+    background-image: url('../images/bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-position: center; /* a imagem é muito grande entao para definir qual parte sera visualizada tem-se o top, center e o bottom*/
+    overflow: hidden; /* tudo que passar do tamanho definido vai ser cortado*/
+
+}
+.banner .sliders {
+    width: 1000vw;
+    height: 100%;
+}
+.banner .slide {
+    width: 100vw;
+    height: 100%;
+    display: inline-block; /* slider um ao lado do outro */
+    background-color: rgba(0,0,0,0.7);  /* fica com um tom por cima da img*/  
+}
+.banner .slidearea {
+    display:flex;
+    flex-direction: column; /* textos em colunas */
+    height:100%;
+    align-items: center;
+    justify-content: center;
+    color:#fff;
+}
+.banner h1{
+    font-size: 75px;
+    margin-bottom: 20px;    
+}
+.banner h1 {
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 70px;
+    
+}
+.banner span {
+    color: #b28756;
+    font-size: 75px;
+}
+.banner h2 {
+    display: flex;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+ 
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    background-color: #b28756;
+    color: #fff;
+    border: none;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.section-projects .btn{
+    text-align: center;
+    align-items: center;
+    margin: auto;
+   
+}
+.banner .btn:hover {
+    background-color: #80613d;
+}
+.banner .sliders-pointers {
+    width: 100%;
+    height: 20px;
+    position: absolute;
+    margin-top: -50px;
+    display: flex;
+    align-items: center;    
+    justify-content: center;
+
+}
+.banner .sliders-pointers .pointer {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    border:2px solid #b28756;
+    margin-left:5px;
+    cursor: pointer;
+}
+.banner .sliders-pointers .pointer.active {
+    background-color: #b28756;
+}   
+.default {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.default .section-title, 
+.default .section-dec {
+    text-align: center;
+    text-transform: uppercase;
+}
+.default .section-title{
+    font-size: 30px;
+    font-weight: bold;
+    color: #000000;
+}
+.default .section-dec {
+    margin-top: 10px;
+    color: #bebebe;
+    margin-bottom: 40px;
+}
+.default .section-body {
+    max-width: 1140px;
+    margin:auto;
+    
+}
+.default.light{
+    background-color: #f9f9f9;
+}
+.default.light .section-title,
+.default.light .section-body{
+    color: #000000;
+}
+.default.dark{
+    background-color: #000000;
+}
+.default.dark .section-title,
+.default.dark .section-body{
+    color: #ffffff;
+}
+.section-services {
+    display: flex;
+   
+}
+.section-service {
+    flex: 1;    
+    text-align: center;
+    border-right:1px solid #b28756;
+}
+.section-service:first-child {  /* para tirar a borda do primeiro item */
+     border-left:1px solid #b28756;
+}
+.section-service h3 {
+    margin-top: 20px;
+    text-transform: uppercase;
+    font-size: 18px;
+}
+.section-service p {
+    margin-top: 10px;
+    color: #bebebe;
+    font-size: 14px;
+    }
+
+/* css de area especifica*/
+.section-aboutus {
+    display:flex;
+}
+.section-aboutus--left {
+    flex: 1;
+}
+.section-aboutus--right {
+    width: 500px;
+    text-align: center;   
+}
+.section-abouts--right img {
+    margin-left: 30px;
+    width: 480px;
+    box-shadow: 0px 7px 10px #333;        /* combremanto da imagem  */
+}   
+.section-abouts--right img:hover {
+    box-shadow: 0px 7px 10px #b28756;
+    transform: scale(1.05); /* aumenta a imagem em 5% */
+    transition: all 0.3s ease; /* transição suave para o efeito de hover */
+}
+.section-abouts--left p {
+    line-height: 1.5; /* espaçamento entre as linhas */
+    font-size: 17px;
+}
+.section-projects {
+    display: flex;
+    flex-direction: column;
+    align-items: center ;
+}
+
+.section-projects--filters {
+    border: 1px solid #725738;
+    border-radius: 30px;
+    display: inline-block;
+    justify-content: center;
+    background-color: f0eeec96;
+   /* box-shadow: 0px 2px 5px #333;  sombra para dar um efeito de profundidade */
+}
+.section-projects--filters ul,
+.section-projects--filters li {
+    list-style: none;
+    padding: 10px 20px;
+}
+.section-projects--filters li {
+    display: inline-block;
+    padding: 20px;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: bold;
+    color: #000000;
+    cursor: pointer;
+    border-left: 1px solid #725738;
+    border-bottom: 1px solid #f0eeec96 none;
+    cursor: pointer;
+}
+.section-projects--filters li:hover,
+.section-projects--filters li.active {
+    border-bottom: 3px solid #b28756;
+    
+}
+.section-projects--filters li:first-child {
+    border-left: none; /* para tirar a borda do primeiro item */
+}
+.section-projects--photographs {
+    width: 100vw;
+    max-width: 1140px;
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap; /* para quebrar a linha quando chegar no limite da tela */
+    justify-content: center;
+}
+.section-projects--photograph {
+    width: 280px;
+    background-color: red;
+}
+
+.section-projects--photoare {
+    margin: 10px;
+    width: 260px;
+    height: 160px;
+}
+.section-projects--photoare img {
+    width: inherit;   /* A imagem tera a mesma area do photoare  poderia ter colocado 260px*/
+    height: inherit;  /* A imagem tera a mesma area do photoare pederia ter colocado 160px */                 
+    object-fit: cover; /* para a imagem preencher todo o espaço definido */
+}
+.section-projects--info {
+    position: absolute;
+    background-color: rgba(0,0,0,0.7);
+    width: inherit;
+    height: inherit;
+    display: none;
+    flex-direction:column; /* para o texto ficar em baixo da imagem */
+    justify-content: center;
+    align-items: center;
+    color:#fff
+}
+.section-projects--info h5 {
+    font-size: 15px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.section-projects--photoare:hover .section-projects--info {
+    display: flex;
+}
